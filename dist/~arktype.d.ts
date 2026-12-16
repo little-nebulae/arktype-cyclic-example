@@ -1,4 +1,11 @@
 // the shapes of this build's Types, Scopes and Modules
+export type JsonScope = {
+    JsonPrimitive: JsonPrimitiveSchema;
+    JsonObject: JsonObjectSchema;
+    JsonArray: JsonArraySchema;
+    JsonStructure: JsonStructureSchema;
+    JsonValue: JsonValueSchema;
+};
 export type JsonModule = {
     JsonPrimitive: JsonPrimitiveSchema;
     JsonObject: JsonObjectSchema;

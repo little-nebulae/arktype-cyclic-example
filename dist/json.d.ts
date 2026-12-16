@@ -1,3 +1,4 @@
+export declare const JsonScope: import("arktype").Scope<import("./~arktype.js").JsonScope>;
 export declare const JsonModule: import("arktype").Module<import("./~arktype.js").JsonModule>;
 export declare const JsonPrimitiveSchema: import("arktype").Type<import("./~arktype.js").JsonPrimitiveSchema, import("./~arktype.js").JsonModule>;
 export type JsonPrimitive = typeof JsonPrimitiveSchema.infer;
