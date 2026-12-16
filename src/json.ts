@@ -1,6 +1,6 @@
 import { type } from "arktype";
 
-const JsonModule = type.module({
+export const JsonModule = type.module({
   JsonPrimitive: "string | number | boolean | null",
   JsonObject: "Record<string, JsonValue>",
   JsonArray: "JsonValue[]",
