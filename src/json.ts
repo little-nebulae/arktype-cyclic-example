@@ -1,12 +1,14 @@
-import { type } from "arktype";
+import { scope } from "arktype";
 
-export const JsonModule = type.module({
+export const JsonScope = scope({
   JsonPrimitive: "string | number | boolean | null",
   JsonObject: "Record<string, JsonValue>",
   JsonArray: "JsonValue[]",
   JsonStructure: "JsonObject | JsonArray",
   JsonValue: "JsonPrimitive | JsonStructure",
 });
+
+export const JsonModule = JsonScope.export();
 
 export const JsonPrimitiveSchema = JsonModule.JsonPrimitive;
 export type JsonPrimitive = typeof JsonPrimitiveSchema.infer;
