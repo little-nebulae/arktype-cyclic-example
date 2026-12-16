@@ -1,0 +1,11 @@
+export declare const JsonModule: import("arktype").Module<import("./~arktype.js").JsonModule>;
+export declare const JsonPrimitiveSchema: import("arktype").Type<import("./~arktype.js").JsonPrimitiveSchema, import("./~arktype.js").JsonModule>;
+export type JsonPrimitive = typeof JsonPrimitiveSchema.infer;
+export declare const JsonObjectSchema: import("arktype").Type<import("./~arktype.js").JsonObjectSchema, import("./~arktype.js").JsonModule>;
+export type JsonObject = typeof JsonObjectSchema.infer;
+export declare const JsonArraySchema: import("arktype").Type<import("./~arktype.js").JsonArraySchema, import("./~arktype.js").JsonModule>;
+export type JsonArray = typeof JsonArraySchema.infer;
+export declare const JsonStructureSchema: import("arktype").Type<import("./~arktype.js").JsonStructureSchema, import("./~arktype.js").JsonModule>;
+export type JsonStructure = typeof JsonStructureSchema.infer;
+export declare const JsonValueSchema: import("arktype").Type<import("./~arktype.js").JsonValueSchema, import("./~arktype.js").JsonModule>;
+export type JsonValue = typeof JsonValueSchema.infer;
